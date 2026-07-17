@@ -1,0 +1,487 @@
+/* ===========================================
+   GLOBAL
+=========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+    background:#eef3f8;
+    color:#333;
+}
+
+/* ===========================================
+   APP
+=========================================== */
+
+.app-container{
+    width:96%;
+    max-width:1250px;
+    margin:20px auto;
+}
+
+/* ===========================================
+   HEADER
+=========================================== */
+
+.header{
+
+    background:linear-gradient(135deg,#0f4c81,#1e88e5);
+
+    color:white;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.header h1{
+
+    font-size:28px;
+
+    margin-bottom:8px;
+
+}
+
+.header p{
+
+    font-size:15px;
+
+    opacity:.95;
+
+}
+
+/* ===========================================
+   NAVIGATION
+=========================================== */
+
+.navigation{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin:20px 0;
+
+}
+
+.nav-button{
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:white;
+
+    color:#1976d2;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.12);
+
+}
+
+.nav-button:hover{
+
+    background:#1976d2;
+
+    color:white;
+
+}
+
+.active{
+
+    background:#1976d2;
+
+    color:white;
+
+}
+
+/* ===========================================
+   CARD
+=========================================== */
+
+.main-content{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    box-shadow:0 6px 20px rgba(0,0,0,.10);
+
+}
+
+/* ===========================================
+   HEADINGS
+=========================================== */
+
+h2{
+
+    text-align:center;
+
+    color:#0f4c81;
+
+    margin-bottom:18px;
+
+    font-size:20px;
+
+}
+
+hr{
+
+    border:none;
+
+    height:2px;
+
+    background:#e4e8ef;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================================
+   FORM
+=========================================== */
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:16px;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+    font-size:14px;
+
+    color:#444;
+
+}
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    height:42px;
+
+    padding:0 12px;
+
+    border:1px solid #d0d7de;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+    background:white;
+
+}
+
+.form-group input:focus,
+.form-group select:focus{
+
+    outline:none;
+
+    border-color:#1976d2;
+
+    box-shadow:0 0 5px rgba(25,118,210,.25);
+
+}
+
+/* ===========================================
+   ERROR
+=========================================== */
+
+.error{
+
+    color:#d32f2f;
+
+    font-size:12px;
+
+    margin-top:4px;
+
+}
+
+/* ===========================================
+   BUTTON
+=========================================== */
+
+.saveBtn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:linear-gradient(135deg,#1565c0,#1e88e5);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.saveBtn:hover{
+
+    transform:translateY(-1px);
+
+    box-shadow:0 5px 15px rgba(30,136,229,.35);
+
+}
+
+/* ===========================================
+   REPORT TABLE
+=========================================== */
+
+table{
+
+    width:100%;
+
+    margin-top:20px;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:8px;
+
+    overflow:hidden;
+
+}
+
+table thead{
+
+    background:#1565c0;
+
+}
+
+table th{
+
+    padding:10px 8px;
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    text-align:center;
+
+    white-space:nowrap;
+
+}
+
+table td{
+
+    padding:10px 8px;
+
+    font-size:14px;
+
+    text-align:center;
+
+    white-space:nowrap;
+
+    border-bottom:1px solid #eeeeee;
+
+}
+
+table tbody tr:nth-child(even){
+
+    background:#fafafa;
+
+}
+
+table tbody tr:hover{
+
+    background:#eef6ff;
+
+}
+
+/* ===========================================
+   SUCCESS
+=========================================== */
+
+.success{
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+    padding:12px;
+
+    border-left:5px solid #43a047;
+
+    border-radius:6px;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================================
+   TOAST
+=========================================== */
+
+.toast{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    background:#28a745;
+
+    color:white;
+
+    padding:15px 22px;
+
+    border-radius:8px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    animation:slideIn .4s ease;
+
+    z-index:9999;
+
+}
+
+.toast-icon{
+
+    font-size:22px;
+
+}
+
+@keyframes slideIn{
+
+    from{
+
+        transform:translateX(120%);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateX(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:18px;
+
+    color:#777;
+
+    font-size:13px;
+
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media(max-width:900px){
+
+    .form-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .navigation{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .nav-button{
+
+        width:220px;
+
+    }
+
+    .header h1{
+
+        font-size:22px;
+
+    }
+
+    .main-content{
+
+        padding:20px;
+
+    }
+
+}

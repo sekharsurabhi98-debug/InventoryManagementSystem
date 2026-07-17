@@ -1,0 +1,4 @@
+GitRepositoriesView.GitDirectories=D\:\\CapstoneAssessment\\InventoryManagementSystem_14189314\\InventoryManagementSystem_14189314\\VendorService\\.git;D\:\\CapstoneAssessment\\InventoryManagementSystem_14189314\\InventoryManagementSystem_14189314\\InventoryManagementSystem\\.git;D\:\\CapstoneAssessment\\InventoryManagementSystem_14189314\\InventoryManagementSystem_14189314\\MaterialService\\.git;
+GitRepositoriesView.GitDirectories.relative=VendorService\\.git;InventoryManagementSystem\\.git;MaterialService\\.git;
+core_autoIgnoreDerivedResources=false
+eclipse.preferences.version=1

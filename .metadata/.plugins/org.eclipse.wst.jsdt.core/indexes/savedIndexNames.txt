@@ -1,0 +1,9 @@
+INDEX VERSION 1.4+D:\CapstoneAssessment\InventoryManagementSystem_14189314\InventoryManagementSystem_14189314\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1029893175.index
+3802144012.index
+2599920246.index
+3170969274.index
+3247861087.index
+2717316604.index
+2546897443.index
+3765397215.index
